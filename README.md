@@ -1,6 +1,6 @@
 ### Hi, I'm Sanyam 👋
 
-Application Engineering Associate at **SAP Labs India**, working on **SAP Digital Manufacturing**. I build and maintain backend microservices and REST APIs, keep an eye on their reliability (SLOs, P95/P99 latency), and serve as my Scrum team's **Security Champion**.
+Application Engineering Associate at **SAP Labs India**, working on **SAP Digital Manufacturing**. I build and maintain backend microservices and REST APIs, keep an eye on their reliability (SLOs, P95/P99 latency).
 
 Outside work, I'm drawn to the place where **applied mathematics meets computing**: distributed and evolutionary computation, quantitative modeling, and statistical analysis.
 
