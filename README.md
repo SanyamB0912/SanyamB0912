@@ -36,4 +36,4 @@ Outside work, I'm drawn to the place where **applied mathematics meets computing
 ---
 
 #### 📫 Reach me
-[Portfolio](https://sanyamb0912.github.io/Portfolio) · [LinkedIn](LINKEDIN_URL) · sbhardwaj091204@gmail.com
+[Portfolio](https://sanyamb0912.github.io/Portfolio) · [LinkedIn](https://www.linkedin.com/in/sanyam-bhardwaj-04b2a4264) · sbhardwaj091204@gmail.com
